@@ -1,0 +1,26 @@
+{
+  "projects": [
+    {
+      "name": "backend-python",
+      "path": "./test-fixtures/backend",
+      "command": "node server.js",
+      "env": {
+        "DEBUG": "true",
+        "PORT": "8080",
+        "SECRET_KEY": "supersecret"
+      }
+    },
+    {
+      "name": "frontend-admin",
+      "path": "./test-fixtures/apps/admin",
+      "command": "node dev.js",
+      "depends_on": ["backend-python"]
+    },
+    {
+      "name": "frontend-client",
+      "path": "./test-fixtures/apps/client",
+      "command": "node dev.js",
+      "depends_on": ["backend-python"]
+    }
+  ]
+}

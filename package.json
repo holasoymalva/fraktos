@@ -1,0 +1,33 @@
+{
+  "name": "fraktos",
+  "version": "0.1.0",
+  "description": "Orchestrates and runs multiple projects concurrently with dependency ordering and log multiplexing.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "fraktos": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "orchestrator",
+    "cli",
+    "runner",
+    "concurrent",
+    "monorepo",
+    "devtools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.3.3"
+  }
+}
